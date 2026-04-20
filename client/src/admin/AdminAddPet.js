@@ -64,7 +64,7 @@ const AdminAddPet = () => {
       };
 
       await axios.post(`${ApiConfig.backendUrl}/api/pets`, formData, config);
-      setSuccess("Pet added successfully");
+      setSuccess("Pet added successfully.");
 
       // Clear the input fields
       setFormData({
